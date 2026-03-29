@@ -1,0 +1,23 @@
+.page-onboarding {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  animation: fadeIn 0.8s ease-out;
+  text-align: center;
+  align-items: center;
+  padding-top: 60px;
+}
+
+.onboarding-graphic {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.onboarding-graphic svg {
+  filter: drop-shadow(0 0 20px rgba(84, 165, 255, 0.1));
+}
